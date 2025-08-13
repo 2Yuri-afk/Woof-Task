@@ -1,0 +1,28 @@
+# Build directories
+build/
+bin/
+out/
+target/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (optional - remove if you want to track tasks)
+data/tasks.txt
+
+# Log files
+*.log
+
+# Temporary files
+tmp_*
+
+# Compiled class files
+*.class
